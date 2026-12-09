@@ -1,0 +1,626 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Maris H2 — Zero-emission green hydrogen fuel generated directly from seawater and renewable energy. Powering sustainable maritime fleets and coastal clean energy." />
+  <title>Maris H2 | Zero-Emission Green Hydrogen From the Sea</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Ambient Ocean Canvas Background -->
+  <canvas id="ocean-canvas" aria-hidden="true"></canvas>
+
+  <!-- Navigation -->
+  <header class="site-header" id="site-header">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Maris H2 Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="18" cy="18" r="16" stroke="url(#brandGrad)" stroke-width="2.2" />
+            <path d="M9 20.5C11.5 18 14 18 16.5 20.5C19 23 21.5 23 24 20.5C25.3 19.2 26.5 18.8 27.5 19" stroke="#00E5C3" stroke-width="2.2" stroke-linecap="round" />
+            <circle cx="15" cy="13" r="2.2" fill="#38BDF8" />
+            <circle cx="21.5" cy="11.5" r="1.6" fill="#00E5C3" />
+            <defs>
+              <linearGradient id="brandGrad" x1="2" y1="2" x2="34" y2="34" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#00E5C3" />
+                <stop offset="1" stop-color="#38BDF8" />
+              </linearGradient>
+            </defs>
+          </svg>
+        </span>
+        <span class="brand-text">Maris<span class="brand-accent">H<sub>2</sub></span></span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#process">How It Works</a>
+        <a href="#solutions">Sea Fuel</a>
+        <a href="#impact">Impact Calculator</a>
+        <a href="#comparison">Why Seawater</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#contact" class="btn btn-primary btn-sm">Request Pilot</a>
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+          aria-label="Toggle navigation menu"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <nav class="container mobile-nav-links" aria-label="Mobile navigation">
+        <a href="#process">How It Works</a>
+        <a href="#solutions">Sea Fuel</a>
+        <a href="#impact">Impact Calculator</a>
+        <a href="#comparison">Why Seawater</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact" class="btn btn-primary">Request Pilot</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            100% Zero-Emission Seawater Hydrogen
+          </div>
+          <h1>
+            Clean Fuel Born From the Sea.
+            <span class="gradient-text">Zero Emissions Left Behind.</span>
+          </h1>
+          <p class="hero-subtitle">
+            We generate pure green hydrogen fuel directly from ocean water and offshore renewables—replacing fossil marine diesel with natural, emission-free energy whose only exhaust is clean water vapor.
+          </p>
+
+          <div class="hero-cta-row">
+            <a href="#contact" class="btn btn-primary btn-lg">
+              Launch a Clean Fuel Pilot
+              <svg class="btn-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M4 10H16M16 10L11 5M16 10L11 15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </a>
+            <a href="#process" class="btn btn-secondary btn-lg">See Seawater Process</a>
+          </div>
+
+          <dl class="hero-stats">
+            <div class="stat-item">
+              <dt>Tailpipe Carbon</dt>
+              <dd>0g CO<sub>2</sub></dd>
+            </div>
+            <div class="stat-item">
+              <dt>Freshwater Used</dt>
+              <dd>0 Liters</dd>
+            </div>
+            <div class="stat-item">
+              <dt>Byproduct</dt>
+              <dd>Pure O<sub>2</sub> &amp; H<sub>2</sub>O</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-card">
+            <div class="hero-media-wrap">
+              <img
+                id="hero-ocean-img"
+                src="assets/hero-ocean-hydrogen.jpg"
+                alt="Offshore renewable hydrogen generation platform and zero-emission vessel on deep teal ocean waters"
+                loading="eager"
+              />
+              <div class="hero-media-overlay" aria-hidden="true"></div>
+
+              <!-- Floating live telemetry badge -->
+              <div class="telemetry-pill top-left">
+                <span class="mono-label">ELECTROLYSIS REACTION</span>
+                <span class="mono-value">2H<sub>2</sub>O + Wind/Solar &rarr; 2H<sub>2</sub> + O<sub>2</sub></span>
+              </div>
+
+              <div class="telemetry-pill bottom-right">
+                <div class="telemetry-metric">
+                  <span class="metric-dot"></span>
+                  <div>
+                    <span class="mono-label">MARINE EXHAUST</span>
+                    <strong class="mono-value">100% Water Vapor</strong>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sector Strip -->
+      <div class="sector-strip">
+        <div class="container sector-inner">
+          <span class="sector-heading">Built to decarbonize</span>
+          <ul class="sector-list" aria-label="Target industries">
+            <li>Maritime Cargo Fleets</li>
+            <li>Green Port Bunkering</li>
+            <li>Offshore Support Vessels</li>
+            <li>Coastal Microgrids</li>
+            <li>Island Power Systems</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- How It Works: Interactive Seawater-to-Fuel Cycle -->
+    <section class="section" id="process">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Natural Energy Cycle</span>
+          <h2>From Living Ocean to Zero-Emission Fuel</h2>
+          <p>
+            Unlike traditional hydrogen that relies on fossil gas or scarce freshwater, our modular marine electrolyzers harness ocean water and natural renewables in a closed, sustainable loop.
+          </p>
+        </div>
+
+        <div class="process-layout">
+          <div class="process-steps" role="tablist" aria-label="Seawater hydrogen production stages">
+            <button
+              class="process-step is-active"
+              type="button"
+              role="tab"
+              aria-selected="true"
+              data-step="0"
+            >
+              <span class="step-num">01</span>
+              <div>
+                <h3>Offshore Renewable Capture</h3>
+                <p>Offshore wind, tidal currents, and marine solar arrays feed 100% clean electricity directly to coastal and floating hydrogen hubs.</p>
+              </div>
+            </button>
+
+            <button
+              class="process-step"
+              type="button"
+              role="tab"
+              aria-selected="false"
+              data-step="1"
+            >
+              <span class="step-num">02</span>
+              <div>
+                <h3>Direct Seawater Intake &amp; Separation</h3>
+                <p>Anti-fouling, salt-tolerant membranes draw seawater without depleting freshwater aquifers or competing with drinking supplies.</p>
+              </div>
+            </button>
+
+            <button
+              class="process-step"
+              type="button"
+              role="tab"
+              aria-selected="false"
+              data-step="2"
+            >
+              <span class="step-num">03</span>
+              <div>
+                <h3>Zero-Emission Electrolysis</h3>
+                <p>Clean electricity splits water molecules into high-purity green H<sub>2</sub> gas while releasing natural oxygen and safely balanced mineral water.</p>
+              </div>
+            </button>
+
+            <button
+              class="process-step"
+              type="button"
+              role="tab"
+              aria-selected="false"
+              data-step="3"
+            >
+              <span class="step-num">04</span>
+              <div>
+                <h3>Emission-Free Sea Propulsion</h3>
+                <p>Fuel cells power ships, ferries, and port fleets cleanly. When hydrogen powers a vessel, its only output is pure water returning to nature.</p>
+              </div>
+            </button>
+          </div>
+
+          <div class="process-visualizer" aria-live="polite">
+            <div class="visualizer-stage">
+              <svg class="cycle-diagram" viewBox="0 0 520 380" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Interactive diagram of seawater hydrogen fuel cycle">
+                <defs>
+                  <linearGradient id="waterGrad" x1="0" y1="220" x2="0" y2="380" gradientUnits="userSpaceOnUse">
+                    <stop stop-color="#0A3A4A" stop-opacity="0.7" />
+                    <stop offset="1" stop-color="#04151F" stop-opacity="0.95" />
+                  </linearGradient>
+                  <linearGradient id="beamGrad" x1="0" y1="0" x2="1" y2="1">
+                    <stop stop-color="#00E5C3" />
+                    <stop offset="1" stop-color="#38BDF8" />
+                  </linearGradient>
+                </defs>
+
+                <!-- Sky/Sea horizon -->
+                <rect x="0" y="240" width="520" height="140" rx="16" fill="url(#waterGrad)" />
+                <path d="M0 245C45 235 85 255 130 245C175 235 215 255 260 245C305 235 345 255 390 245C435 235 475 255 520 245" stroke="#00E5C3" stroke-opacity="0.45" stroke-width="2" />
+
+                <!-- Node 1: Offshore Turbine / Sun -->
+                <g class="diagram-node node-0 is-highlighted">
+                  <circle cx="95" cy="95" r="42" fill="#0A2838" stroke="#00E5C3" stroke-width="2" />
+                  <!-- Wind turbine icon -->
+                  <line x1="95" y1="90" x2="95" y2="124" stroke="#E2F8FF" stroke-width="3" stroke-linecap="round" />
+                  <path d="M95 90L76 74M95 90L116 78M95 90L93 64" stroke="#00E5C3" stroke-width="3" stroke-linecap="round" />
+                  <circle cx="95" cy="90" r="4" fill="#E2F8FF" />
+                  <text x="95" y="156" text-anchor="middle" fill="#D5F4FA" font-size="12" font-weight="600">1. Wind &amp; Solar</text>
+                </g>
+
+                <!-- Flow line 1 -> 2 -->
+                <path class="flow-path flow-0" d="M137 95H218" stroke="#38BDF8" stroke-width="2.5" stroke-dasharray="6 6" />
+
+                <!-- Node 2: Seawater Intake -->
+                <g class="diagram-node node-1">
+                  <circle cx="260" cy="240" r="42" fill="#0A2838" stroke="#38BDF8" stroke-width="2" />
+                  <path d="M240 244C246 236 254 236 260 244C266 252 274 252 280 244" stroke="#38BDF8" stroke-width="3" stroke-linecap="round" />
+                  <path d="M244 231C249 225 255 225 260 231C265 237 271 237 276 231" stroke="#00E5C3" stroke-width="2.2" stroke-linecap="round" />
+                  <text x="260" y="302" text-anchor="middle" fill="#D5F4FA" font-size="12" font-weight="600">2. Seawater Intake</text>
+                </g>
+
+                <!-- Flow line 1 -> 3 & 2 -> 3 -->
+                <path class="flow-path flow-1" d="M260 198V140" stroke="#00E5C3" stroke-width="2.5" stroke-dasharray="6 6" />
+
+                <!-- Node 3: Electrolyzer Core -->
+                <g class="diagram-node node-2">
+                  <rect x="216" y="53" width="88" height="84" rx="18" fill="#0C3144" stroke="#00E5C3" stroke-width="2.2" />
+                  <text x="260" y="92" text-anchor="middle" fill="#00E5C3" font-size="20" font-weight="700">H₂</text>
+                  <text x="260" y="114" text-anchor="middle" fill="#A9D7E3" font-size="11">+ Pure O₂</text>
+                  <text x="260" y="38" text-anchor="middle" fill="#D5F4FA" font-size="12" font-weight="600">3. Electrolyzer</text>
+                </g>
+
+                <!-- Flow line 3 -> 4 -->
+                <path class="flow-path flow-2" d="M304 95H384" stroke="#00E5C3" stroke-width="2.5" stroke-dasharray="6 6" />
+                <path class="flow-path flow-3" d="M425 137V195" stroke="#10B981" stroke-width="2.5" stroke-dasharray="6 6" />
+
+                <!-- Node 4: Clean Vessel / Sea Fuel -->
+                <g class="diagram-node node-3">
+                  <circle cx="425" cy="95" r="42" fill="#0A2838" stroke="#10B981" stroke-width="2" />
+                  <!-- Minimal ship silhouette -->
+                  <path d="M398 102H452L444 114H406L398 102Z" fill="#00E5C3" />
+                  <rect x="411" y="88" width="24" height="12" rx="2" fill="#E2F8FF" />
+                  <circle cx="436" cy="79" r="3" fill="#38BDF8" />
+                  <text x="425" y="156" text-anchor="middle" fill="#D5F4FA" font-size="12" font-weight="600">4. Zero-Emission Fleet</text>
+                </g>
+
+                <!-- Water Vapor Return badge -->
+                <g class="diagram-node node-3">
+                  <rect x="355" y="200" width="140" height="32" rx="16" fill="#072230" stroke="#10B981" stroke-opacity="0.7" />
+                  <text x="425" y="220" text-anchor="middle" fill="#A7F3D0" font-size="11" font-weight="600">Only H₂O Vapor Exhaust</text>
+                </g>
+              </svg>
+
+              <div class="visualizer-caption" id="process-caption">
+                <span class="caption-badge">STAGE 01 &bull; CLEAN INPUT</span>
+                <h4>Offshore Wind &amp; Marine Solar Power</h4>
+                <p>Dedicated offshore wind and solar arrays supply zero-carbon electricity directly to coastal and floating electrolysis units—eliminating fossil grid dependence from day one.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Solutions Grid -->
+    <section class="section section-alt" id="solutions">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Fuel of the Sea</span>
+          <h2>Sustainable Hydrogen for Every Marine &amp; Coastal Need</h2>
+          <p>
+            Modular fuel generation and clean propulsion built for hard-to-decarbonize shipping lanes, ports, and coastal communities.
+          </p>
+        </div>
+
+        <div class="cards-grid">
+          <article class="feature-card">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M3 17l2-5h14l2 5M5 12V7a2 2 0 012-2h10a2 2 0 012 2v5M2 20c2 0 2-1.5 4-1.5s2 1.5 4 1.5 2-1.5 4-1.5 2 1.5 4 1.5 2-1.5 4-1.5" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <h3>Emission-Free Marine Fuel</h3>
+            <p>High-density green hydrogen and e-fuels engineered for ferries, tugboats, offshore service ships, and coastal freighters—zero sulfur, zero particulates, zero CO<sub>2</sub>.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M12 2.69l5.66 5.66a8 8 0 11-11.31 0z" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <h3>Direct Seawater Electrolysis</h3>
+            <p>Proprietary membrane filtration turns abundant ocean water into clean hydrogen on-site, protecting rivers and municipal freshwater ecosystems.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <h3>Green Port Bunkering</h3>
+            <p>Containerized port-side hydrogen production and rapid fueling stations keep maritime schedules moving with clean, locally generated sea fuel.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <circle cx="12" cy="12" r="9" />
+                <path d="M3.6 9h16.8M3.6 15h16.8M12 3a14 14 0 010 18M12 3a14 14 0 000 18" stroke-linecap="round" />
+              </svg>
+            </div>
+            <h3>Coastal Grid &amp; Island Storage</h3>
+            <p>Store surplus wind and solar power as green hydrogen for weeks or seasons—giving islands and coastal towns resilient, 24/7 renewable electricity.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Impact Calculator -->
+    <section class="section" id="impact">
+      <div class="container">
+        <div class="calculator-shell">
+          <div class="calculator-intro">
+            <span class="section-tag">Impact Estimator</span>
+            <h2>Measure Your Zero-Emission Shift</h2>
+            <p>
+              Adjust your fleet's daily fossil fuel usage to estimate the annual carbon emissions eliminated and freshwater preserved by switching to seawater green hydrogen.
+            </p>
+
+            <div class="slider-control">
+              <div class="slider-label-row">
+                <label for="fuel-slider">Daily Marine Diesel Replaced</label>
+                <span class="slider-readout" id="slider-readout">10 tons / day</span>
+              </div>
+              <input
+                type="range"
+                id="fuel-slider"
+                min="1"
+                max="100"
+                value="10"
+                step="1"
+              />
+              <div class="slider-bounds">
+                <span>1 ton (Harbor Tug)</span>
+                <span>50 tons (Coastal Fleet)</span>
+                <span>100 tons (Major Port)</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="calculator-results" aria-live="polite">
+            <div class="result-card highlight">
+              <span class="result-label">Annual CO<sub>2</sub> Eliminated</span>
+              <strong class="result-value" id="co2-saved">11,534 t</strong>
+              <span class="result-sub">Equiv. to ~2,500 cars off the road</span>
+            </div>
+
+            <div class="result-card">
+              <span class="result-label">Green H<sub>2</sub> Produced / Year</span>
+              <strong class="result-value" id="h2-produced">1,314 t</strong>
+              <span class="result-sub">100% renewable seawater feedstock</span>
+            </div>
+
+            <div class="result-card">
+              <span class="result-label">Freshwater Conserved / Year</span>
+              <strong class="result-value" id="freshwater-saved">14.5M L</strong>
+              <span class="result-sub">Zero draw from municipal freshwater</span>
+            </div>
+
+            <div class="result-card">
+              <span class="result-label">SO<sub>x</sub> &amp; Soot Exhaust</span>
+              <strong class="result-value">0.0 kg</strong>
+              <span class="result-sub">Pure water vapor tailpipe output</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Comparison Section -->
+    <section class="section section-alt" id="comparison">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Why Seawater H₂</span>
+          <h2>A Cleaner Standard for Maritime &amp; Natural Energy</h2>
+          <p>See how direct seawater green hydrogen outperforms conventional marine fuels and fossil-derived hydrogen.</p>
+        </div>
+
+        <div class="table-wrap">
+          <table class="comparison-table">
+            <thead>
+              <tr>
+                <th>Metric</th>
+                <th class="col-featured">Maris H<sub>2</sub> (Seawater Green)</th>
+                <th>Freshwater Electrolysis</th>
+                <th>Marine Diesel / Bunker Fuel</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>CO<sub>2</sub> &amp; Greenhouse Exhaust</td>
+                <td class="col-featured"><span class="badge-good">Zero (0g CO<sub>2</sub>)</span></td>
+                <td>Zero at tailpipe</td>
+                <td><span class="badge-bad">~3.16t CO<sub>2</sub> per ton fuel</span></td>
+              </tr>
+              <tr>
+                <td>Freshwater Resource Strain</td>
+                <td class="col-featured"><span class="badge-good">None (Uses Ocean Water)</span></td>
+                <td>High (~9–11L per kg H<sub>2</sub>)</td>
+                <td>Moderate refining use</td>
+              </tr>
+              <tr>
+                <td>Energy Source</td>
+                <td class="col-featured"><span class="badge-good">100% Wind, Solar &amp; Tidal</span></td>
+                <td>Varies by grid mix</td>
+                <td><span class="badge-bad">Extracted Fossil Oil</span></td>
+              </tr>
+              <tr>
+                <td>Sulfur, NO<sub>x</sub> &amp; Particulates</td>
+                <td class="col-featured"><span class="badge-good">Zero Harmful Pollutants</span></td>
+                <td>Zero with fuel cells</td>
+                <td><span class="badge-bad">Heavy Ocean &amp; Port Smog</span></td>
+              </tr>
+              <tr>
+                <td>On-Site Coastal Scalability</td>
+                <td class="col-featured"><span class="badge-good">Modular &amp; Port-Ready</span></td>
+                <td>Limited by water pipelines</td>
+                <td>Requires global tanker supply</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section" id="faq">
+      <div class="container faq-container">
+        <div class="section-header">
+          <span class="section-tag">Common Questions</span>
+          <h2>Science &amp; Sustainability Details</h2>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false">
+              <span>Does seawater hydrogen generation harm marine ecosystems?</span>
+              <span class="faq-chevron" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>
+                No. Our low-velocity intake screens protect marine life, and mineral-balanced return water is diffused gently back into open currents so local salinity and temperature remain within natural ocean variations.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false">
+              <span>What happens when a hydrogen-powered ship burns or uses this fuel?</span>
+              <span class="faq-chevron" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>
+                In a hydrogen fuel cell, green H<sub>2</sub> recombines cleanly with oxygen from the air to generate electricity for the vessel's motors. The only byproduct emitted is pure water vapor—no carbon dioxide, sulfur, or black soot.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false">
+              <span>Why generate hydrogen from the sea instead of freshwater?</span>
+              <span class="faq-chevron" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>
+                Over 96% of Earth's water is in our oceans, while freshwater is increasingly scarce. By using seawater directly at ports and offshore platforms, we produce clean fuel right where ships refuel without competing with communities or agriculture.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false">
+              <span>Can we deploy a modular unit for our port or coastal fleet?</span>
+              <span class="faq-chevron" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>
+                Yes. Our containerized electrolyzer blocks scale from small harbor pilot units (1–5 MW) up to multi-hundred-megawatt green bunkering hubs tailored to your vessels and renewable energy supply.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact / Pilot Inquiry CTA -->
+    <section class="section section-cta" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-copy">
+          <span class="section-tag">Partner With Us</span>
+          <h2>Ready to Fuel Your Fleet With Clean Ocean Energy?</h2>
+          <p>
+            Whether you operate a harbor fleet, manage port infrastructure, or develop coastal renewables, our engineering team can size a zero-emission seawater hydrogen pilot for your operation.
+          </p>
+
+          <ul class="contact-highlights">
+            <li>Custom feasibility &amp; emissions reduction audit</li>
+            <li>Modular port-side or offshore deployment plans</li>
+            <li>Zero-emission hydrogen &amp; fuel cell integration guidance</li>
+          </ul>
+        </div>
+
+        <form class="contact-form" id="pilot-form" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Full Name</label>
+              <input type="text" id="name" name="name" placeholder="Jordan Rivera" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Work Email</label>
+              <input type="email" id="email" name="email" placeholder="jordan@portenergy.com" required />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="organization">Organization / Fleet</label>
+              <input type="text" id="organization" name="organization" placeholder="Pacific Clean Maritime" />
+            </div>
+            <div class="form-group">
+              <label for="sector">Primary Interest</label>
+              <select id="sector" name="sector">
+                <option value="marine-fuel">Zero-Emission Marine Fuel</option>
+                <option value="port-hub">Port Hydrogen Bunkering Hub</option>
+                <option value="offshore-electrolyzer">Offshore Seawater Electrolysis</option>
+                <option value="coastal-storage">Coastal &amp; Island Energy Storage</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Project Details</label>
+            <textarea id="message" name="message" rows="3" placeholder="Tell us about your daily energy needs, fleet size, or coastal location..."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full">Request Pilot Assessment</button>
+          <p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-text">Maris<span class="brand-accent">H<sub>2</sub></span></span>
+        <p>Natural green hydrogen fuel generated from the sea—making global energy clean, circular, and emission-free.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#process">Technology</a>
+        <a href="#solutions">Marine Fuel</a>
+        <a href="#impact">Calculator</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <p class="footer-note">&copy; <span id="year"></span> Maris H<sub>2</sub>. Clean Ocean Energy Concept Template.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
